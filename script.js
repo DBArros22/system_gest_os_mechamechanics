@@ -24,20 +24,6 @@ let db = {
   exits: []
 };
 
- /* Dados add temporiariamente sem firebase*/
-const TEST_LOGIN = { email: 'admin@mcmotos.com', pass: '123456' };
-
-let db = JSON.parse(localStorage.getItem('mcmotos_temp_db')) || {
-  products: [],
-  orders: [],
-  exits: []
-};
-
-function saveTempDB() {
-  localStorage.setItem('mcmotos_temp_db', JSON.stringify(db));
-}
-
-
 
 let currentOSParts = [];
 let selectedPartForOS = null;
