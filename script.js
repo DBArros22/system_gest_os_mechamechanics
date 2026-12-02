@@ -1,29 +1,27 @@
-// ==========================================
-// BANCO DE DADOS LOCAL & DADOS INICIAIS (SEED)
-// ==========================================
 
- 
+// Dados do firebase 
+
+
 const firebaseConfig = {
-    apiKey: "AIzaSyBc-m8z_4s9ntQ_vgvpqxX_XdpSbGUiXJc",
-    authDomain: "system-gestos-mcmotos.firebaseapp.com",
-    projectId: "system-gestos-mcmotos",
-    storageBucket: "system-gestos-mcmotos.firebasestorage.app",
-    messagingSenderId: "775485221125",
-    appId: "1:775485221125:web:2b8ef6e909d7f93983af6c",
-    measurementId: "G-57LCNLEFC6"
-  };
+  apiKey: "AIzaSyBc-m8z_4s9ntQ_vgvpqxX_XdpSbGUiXJc",
+  authDomain: "system-gestos-mcmotos.firebaseapp.com",
+  projectId: "system-gestos-mcmotos",
+  storageBucket: "system-gestos-mcmotos.firebasestorage.app",
+  messagingSenderId: "775485221125",
+  appId: "1:775485221125:web:2b8ef6e909d7f93983af6c",
+  measurementId: "G-57LCNLEFC6"
+};
 
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const firestore = firebase.firestore();
 
-// Estado em memória alimentado 100% pelo Firebase (sem dados chumbados)
+// Estado em memória alimentado 100% pelo Firebase
 let db = {
   products: [],
   orders: [],
   exits: []
 };
-
 
 let currentOSParts = [];
 let selectedPartForOS = null;
