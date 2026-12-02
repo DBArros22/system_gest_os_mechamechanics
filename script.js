@@ -2,6 +2,7 @@
 // BANCO DE DADOS LOCAL & DADOS INICIAIS (SEED)
 // ==========================================
 
+/*
 const firebaseConfig = {
     apiKey: "AIzaSyBc-m8z_4s9ntQ_vgvpqxX_XdpSbGUiXJc",
     authDomain: "system-gestos-mcmotos.firebaseapp.com",
@@ -21,7 +22,7 @@ let db = {
   products: [],
   orders: [],
   exits: []
-};
+};*/
 
 let currentOSParts = [];
 let selectedPartForOS = null;
